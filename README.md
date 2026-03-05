@@ -50,7 +50,7 @@ The [`recipes/`](recipes/) directory contains a growing library of well-known po
 |--------|--------|---------|------|-------|
 | [Tetsu Kasuya 4:6](recipes/4-6-method.json) | Tetsu Kasuya | V60 | 20 g | 300 g |
 | [Better 1-Cup V60 (V2)](recipes/hoffmann-v2.json) | James Hoffmann | V60 | 15 g | 250 g |
-| [God/Devil Switch](recipes/kasuya-god-devil.json) | Tetsu Kasuya | V60 | 20 g | 300 g |
+| [God/Devil Switch](recipes/kasuya-god-devil.json) | Tetsu Kasuya | Hario Switch | 20 g | 300 g |
 | [Single-Pour](recipes/lance-hedrick-single-pour.json) | Lance Hedrick | V60 | 15 g | 250 g |
 | [Scott Rao V60](recipes/scott-rao-v60.json) | Scott Rao | V60 | 15 g | 250 g |
 
